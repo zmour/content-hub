@@ -1,0 +1,15 @@
+[
+    {
+        "id": "e1",
+        "time": 1796119200000,
+        "type": "LOGIN_ERROR",
+        "realmId": "r1",
+        "clientId": "app",
+        "userId": "u1",
+        "ipAddress": "203.0.113.10",
+        "error": "invalid_user_credentials",
+        "details": {
+            "username": "jane"
+        }
+    }
+]

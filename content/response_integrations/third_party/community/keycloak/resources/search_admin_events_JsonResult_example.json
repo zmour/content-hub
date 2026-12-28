@@ -1,0 +1,16 @@
+[
+    {
+        "id": "a1",
+        "time": 1796119200000,
+        "realmId": "r1",
+        "authDetails": {
+            "realmId": "r0",
+            "clientId": "c1",
+            "userId": "u2",
+            "ipAddress": "203.0.113.20"
+        },
+        "operationType": "CREATE",
+        "resourceType": "REALM_ROLE_MAPPING",
+        "resourcePath": "users/u1/role-mappings/realm"
+    }
+]

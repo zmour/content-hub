@@ -1,0 +1,7 @@
+{
+    "API Root": "https://keycloak.example.com",
+    "Realm": "test-value",
+    "Client ID": "test-value",
+    "Client Secret": "test-value",
+    "Verify SSL": true
+}
